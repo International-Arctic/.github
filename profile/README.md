@@ -304,3 +304,21 @@ Arctic LNG Potential
 	•	Small/local concepts (e.g., Inuvialuit project near Inuvik/Tuktoyaktuk) are not mapped at high res publicly.
 These PDFs are the closest to “high resolution” available from official/government sources. If you need more specific details on a project (e.g., zooming into Kitimat area), a description of any map’s contents, or help with interactive overlays, just let me know!
 
+---
+
+## Open Arctic projects
+
+| Project | What it is | Get involved |
+|---|---|---|
+| [Arctic-Trade-Lanes](https://github.com/International-Arctic/Arctic-Trade-Lanes) | Code for [arctictradelanes.com](https://arctictradelanes.com) — Arctic GIS/OSINT atlas, NSR and Polar Silk Road layers | [Issues](https://github.com/International-Arctic/Arctic-Trade-Lanes/issues/new/choose) · [Discussions](https://github.com/International-Arctic/Arctic-Trade-Lanes/discussions) · [CONTRIBUTING](https://github.com/International-Arctic/Arctic-Trade-Lanes/blob/main/CONTRIBUTING.md) |
+| [ArcticTradeLanes-Dataset](https://github.com/International-Arctic/ArcticTradeLanes-Dataset) | Open Arctic GIS/OSINT dataset (ports, lanes, shipyards, programmes) | Source-linked corrections and new rows welcome |
+| [.github](https://github.com/International-Arctic/.github) | Organisation profile and community health files | — |
+
+Ways to work with us:
+
+- **Contributors** — send source-linked data corrections, source tips or client-side filters. See the byte and latency budget in `CONTRIBUTING.md`.
+- **Universities and research groups** — free research and teaching access on request: `partners@arctictradelanes.com`.
+- **Enterprises, institutions and agencies** — corridor feed, data licence, custom CRS and archival snapshots via [pricing](https://arctictradelanes.com/pricing) or `partners@arctictradelanes.com`.
+- **Operators and brokers** — list what you operate on [the people map](https://arctictradelanes.com/people-map) or sponsor a corridor dossier: `collaborate@arctictradelanes.com`.
+
+The service pays for itself: route-intelligence runs are 5 USDC on Base via x402, corridor dossier sponsorship is 149 USDC, and enterprise feeds are licensed. Open layers stay free.
